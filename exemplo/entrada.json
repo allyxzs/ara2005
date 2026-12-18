@@ -1,0 +1,9 @@
+{
+  "area_ha": 42,
+  "implement_m": 6,
+  "speed_kmh": 9,
+  "headland_m": 12,
+  "overlap_pct": 4,
+  "fuel_l_h": 18,
+  "obstacles": 5
+}
